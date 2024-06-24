@@ -9,8 +9,8 @@
    https://fonts.google.com/?subset=korean&preview.text=Hi%20there,%20I%27m%20JiYeong%20Lee&noto.script=Kore
 
 ### 4. 배지 만들기
-   기본 설명) https://shields.io/badges
-   사이트) https://simpleicons.org/?q=Notion
+   기본 설명) https://shields.io/badges <br>
+   사이트) https://simpleicons.org/?q=Notion <br>
    아이콘) https://velog.io/@shlee327/shield.io-마크다운-배지-만들기
 
 
